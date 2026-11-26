@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "finkeel": {
+      "url": "https://mcp.finkeel.app",
+      "auth": {
+        "CLIENT_ID": "cursor-finkeel",
+        "scopes": ["financial:read", "receipts:read"]
+      }
+    }
+  }
+}

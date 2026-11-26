@@ -1,0 +1,15 @@
+{
+  "name": "finkeel",
+  "displayName": "FinKeel",
+  "version": "1.0.0",
+  "description": "Read-only FinKeel totals for one approved mode: income, expenses and net cash flow, plus receipt coverage on Business accounts. No writes.",
+  "author": {
+    "name": "Arctave LLC"
+  },
+  "homepage": "https://finkeel.app/help",
+  "repository": "https://github.com/arctave/finkeel-ai",
+  "license": "MIT",
+  "logo": "assets/finkeel-logo.png",
+  "keywords": ["finance", "ledger", "receipts", "read-only"],
+  "mcpServers": "./cursor/mcp.json"
+}

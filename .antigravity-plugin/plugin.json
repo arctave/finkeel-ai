@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "finkeel",
+  "displayName": "FinKeel",
+  "description": "Read-only FinKeel totals for one approved mode: income, expenses and net cash flow, plus receipt coverage on Business accounts. No writes.",
+  "version": "1.0.0",
+  "logo": "assets/finkeel-logo.png",
+  "suggestedPrompts": [
+    "Using FinKeel, summarize my income, expenses and net cash flow for this year so far.",
+    "In FinKeel, what were my total expenses last month?",
+    "How many of my FinKeel business expenses of $75 or more have a receipt attached?"
+  ],
+  "author": {
+    "name": "Arctave LLC",
+    "url": "https://finkeel.app"
+  },
+  "homepage": "https://finkeel.app/help",
+  "repository": "https://github.com/arctave/finkeel-ai",
+  "keywords": [
+    "finance",
+    "ledger",
+    "receipts",
+    "read-only"
+  ],
+  "license": "MIT"
+}

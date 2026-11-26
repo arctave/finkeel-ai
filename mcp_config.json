@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "finkeel": {
+      "serverUrl": "https://mcp.finkeel.app",
+      "oauth": {
+        "clientId": "antigravity"
+      }
+    }
+  }
+}

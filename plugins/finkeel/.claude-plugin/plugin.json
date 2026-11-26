@@ -1,0 +1,24 @@
+{
+  "name": "finkeel",
+  "displayName": "FinKeel",
+  "version": "1.0.0",
+  "description": "Read-only FinKeel totals and two guided walkthroughs (monthly close, uncategorized-item review) for the assistant you choose. You sign in to FinKeel in your browser and approve one mode; nothing here can change your records.",
+  "author": {
+    "name": "Arctave LLC",
+    "url": "https://finkeel.app"
+  },
+  "homepage": "https://finkeel.app/help",
+  "repository": "https://github.com/arctave/finkeel-ai",
+  "keywords": [
+    "finance",
+    "ledger",
+    "receipts",
+    "read-only"
+  ],
+  "documentationUrl": "https://finkeel.app/help",
+  "supportUrl": "https://finkeel.app/help",
+  "privacyPolicyUrl": "https://finkeel.app/privacy",
+  "termsOfServiceUrl": "https://finkeel.app/terms",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
+}

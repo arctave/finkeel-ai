@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "finkeel": {
+      "type": "http",
+      "url": "https://mcp.finkeel.app",
+      "oauth": {
+        "clientId": "claude-code-finkeel",
+        "callbackPort": 54545
+      }
+    }
+  }
+}

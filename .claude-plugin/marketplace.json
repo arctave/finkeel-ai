@@ -1,0 +1,16 @@
+{
+  "name": "finkeel",
+  "description": "FinKeel's read-only connector for the assistant you choose, with two guided walkthroughs.",
+  "owner": {
+    "name": "Arctave LLC",
+    "url": "https://finkeel.app"
+  },
+  "plugins": [
+    {
+      "name": "finkeel",
+      "source": "./plugins/finkeel",
+      "description": "Read-only FinKeel totals (income, expenses, net cash flow; receipt coverage on Business) plus monthly-close and uncategorized-item walkthroughs.",
+      "category": "finance"
+    }
+  ]
+}

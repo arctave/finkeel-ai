@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.finkeel/finkeel",
+  "title": "FinKeel",
+  "description": "Read-only FinKeel totals: income, expenses, net cash flow; receipt coverage for Business.",
+  "version": "2.0.0",
+  "websiteUrl": "https://finkeel.app/help",
+  "repository": {
+    "url": "https://github.com/arctave/finkeel-ai",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://finkeel.app/pwa-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.finkeel.app"
+    }
+  ]
+}
