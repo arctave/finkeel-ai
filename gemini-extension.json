@@ -1,11 +1,12 @@
 {
   "name": "finkeel",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Read-only FinKeel totals: income, expenses and net cash flow; receipt coverage on Business accounts. You approve one mode in your browser.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "finkeel": {
-      "httpUrl": "https://mcp.finkeel.app",
+      "type": "http",
+      "url": "https://mcp.finkeel.app",
       "oauth": {
         "enabled": true,
         "clientId": "gemini-cli-finkeel",
