@@ -1,7 +1,8 @@
 # Install FinKeel in Cursor
 
 FinKeel's connector is read-only: Cursor can read the totals FinKeel has already computed for the
-one mode you approve. It cannot change anything in FinKeel.
+one mode you approve. It cannot change anything in FinKeel. This setup asks only for totals and
+receipt coverage, so item-level access (transactions, receipt items, accounts) is not offered by it.
 
 ## Option 1: one-click link
 
