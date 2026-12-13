@@ -1,8 +1,9 @@
 # FinKeel for AI assistants
 
 Connect the AI assistant you already use to your own FinKeel figures. The connection is
-**read-only**: your assistant can read totals FinKeel has already computed, and it cannot add,
-change or delete anything, send anything, or move money.
+**read-only**: your assistant can read totals FinKeel has already computed and, only if you
+allow it, individual records. It cannot add, change or delete anything, send anything, or move
+money.
 
 FinKeel is a tracking and estimation tool. It does not give tax, investment or legal advice,
 and it does not prepare or file tax returns.
@@ -16,6 +17,25 @@ and it does not prepare or file tax returns.
 
 When a period has no entries yet, FinKeel says so instead of showing $0.
 
+### Optional item-level access
+
+Three further choices on the approval screen let your assistant read individual records. Each is
+separate, none is pre-selected, and each works for Personal and Business accounts.
+
+| Choice | What it returns |
+|---|---|
+| Transactions (`transactions:read`) | Individual transactions in a date range: date, amount, merchant name, category, source and links to a receipt or transfer |
+| Receipt items (`receipts:items:read`) | Receipt line items: description, quantity, unit price, line total, tax, discounts and category, with store, date and receipt totals |
+| Accounts and balances (`accounts:read`) | Accounts, debts and statements with recorded balances, at most the last four digits, reconciliation status and saved net worth history |
+
+The connection does not send your notes, the bank transaction description field, card numbers,
+full account or loan numbers, bank-connection or email identifiers, receipt images, raw receipt
+text or statement PDF links. Merchant names, receipt line descriptions and account names are sent
+as recorded and are not redacted.
+
+The approval screen lists a choice only when your assistant asks for it. The Gemini CLI and Cursor
+packages here ask only for totals and receipt coverage.
+
 ## How the connection works
 
 - **You approve it on FinKeel's own page.** Your assistant opens `https://finkeel.app/oauth/connect`
@@ -25,11 +45,14 @@ When a period has no entries yet, FinKeel says so instead of showing $0.
   whichever you signed in with. To use the other one, connect again.
 - **You can disconnect at any time** in FinKeel, Settings, Connections. A connection also lapses
   after 30 days without use, and after 90 days at most.
-- **Limits.** 60 reads per hour per connection.
+- **Limits.** Each connection allows 30 successful reads in five minutes and 60 in an hour.
+  There is also a shared limit of 120 successful reads per hour across all connections for one login.
+  If a read hits a limit, wait five minutes and try once. If it still fails due to the limit,
+  pause for an hour.
 - **No secrets in this repository.** Every package here is a public sign-in client (OAuth 2.1 with
   PKCE). Your assistant keeps its own sign-in token in its own credential store.
 
-Once a figure is returned to your assistant, your assistant's own terms govern what happens to it.
+Once anything is returned to your assistant, your assistant's own terms govern what happens to it.
 
 ## Install
 
